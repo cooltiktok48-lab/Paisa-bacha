@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">DreamVault</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_grid">Grid</string>
+    <string name="nav_routines">Routines</string>
+    <string name="nav_dreams">Dreams</string>
+    <string name="quick_save_today">Quick Save</string>
+    <string name="vault_subtitle">365-Day Wealth &amp; Discipline Vault</string>
+    <string name="goal_label">365-Day Target: ₹66,795</string>
+    <string name="notification_channel_name">Daily Savings Reminders</string>
+    <string name="notification_channel_desc">Alerts when your daily DreamVault saving deadline approaches or passes</string>
+</resources>

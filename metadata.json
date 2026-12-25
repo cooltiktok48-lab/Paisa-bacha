@@ -1,0 +1,6 @@
+{
+  "name": "DreamVault",
+  "description": "365-Day Savings & Daily Routine Tracker with flexible amount swapping, dream milestones, and daily deadline reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
